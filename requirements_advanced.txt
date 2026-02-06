@@ -1,0 +1,40 @@
+# Advanced Eye Disease Detection System - Requirements
+
+# Core Deep Learning
+torch>=2.0.0
+torchvision>=0.15.0
+timm>=0.9.0  # PyTorch Image Models (EfficientNet, ViT)
+
+# Data Processing
+numpy>=1.24.0
+pandas>=2.0.0
+pillow>=10.0.0
+opencv-python>=4.8.0
+
+# Augmentation
+albumentations>=1.3.0
+
+# Metrics and Evaluation
+scikit-learn>=1.3.0
+scipy>=1.11.0
+
+# Visualization
+matplotlib>=3.7.0
+seaborn>=0.12.0
+tqdm>=4.65.0
+
+# Dataset Download
+kaggle>=1.5.0
+
+# Training Utilities
+tensorboard>=2.14.0
+
+# Existing Requirements (from backend)
+fastapi>=0.104.0
+uvicorn>=0.24.0
+python-multipart>=0.0.6
+fastai>=2.7.0
+
+# Optional but Recommended
+# CUDA toolkit for GPU support (install separately)
+# cudatoolkit=11.8 (via conda)

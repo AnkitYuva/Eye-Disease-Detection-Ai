@@ -1,0 +1,12 @@
+fastapi
+uvicorn
+fastai
+torch
+torchvision
+ipython
+numpy
+opencv-python
+pillow
+python-multipart
+google-generativeai
+pymongo

@@ -1,0 +1,36 @@
+{
+  "total_images": 250,
+  "train_images": 200,
+  "val_images": 50,
+  "num_classes": 6,
+  "disease_classes": [
+    "Diabetic_Retinopathy",
+    "Opacity",
+    "Glaucoma",
+    "Macular_Edema",
+    "Macular_Degeneration",
+    "Retinal_Vascular_Occlusion"
+  ],
+  "train_distribution": {
+    "Diabetic_Retinopathy": 39,
+    "Opacity": 27,
+    "Glaucoma": 30,
+    "Macular_Edema": 39,
+    "Macular_Degeneration": 43,
+    "Retinal_Vascular_Occlusion": 37
+  },
+  "val_distribution": {
+    "Diabetic_Retinopathy": 10,
+    "Opacity": 10,
+    "Glaucoma": 6,
+    "Macular_Edema": 15,
+    "Macular_Degeneration": 9,
+    "Retinal_Vascular_Occlusion": 10
+  },
+  "multi_label_cases": {
+    "train": 62,
+    "val": 15
+  },
+  "dataset_type": "DEMO (Synthetic)",
+  "note": "This is a synthetic demo dataset for testing. For production, use real VietAI dataset."
+}
